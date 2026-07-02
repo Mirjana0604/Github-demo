@@ -1,0 +1,8 @@
+basa.db
+*.db
+*.csv
+_pycache_/
+venv/
+*docx
+.env
+homeworks/
